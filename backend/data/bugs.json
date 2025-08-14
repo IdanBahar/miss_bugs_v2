@@ -1,0 +1,300 @@
+[
+  {
+    "_id": "abc126",
+    "title": "Profile picture upload fails",
+    "severity": 4,
+    "createdAt": 1731456000000,
+    "labels": ["Frontend", "image"],
+    "description": "Image upload returns error"
+  },
+  {
+    "_id": "abc129",
+    "title": "Notification emails not sent",
+    "severity": 3,
+    "createdAt": 1728297600000,
+    "labels": ["Backend", "Frontend", "cronjob"],
+    "description": "No emails triggered for events"
+  },
+  {
+    "_id": "abc130",
+    "title": "Map not loading on location page",
+    "severity": 5,
+    "createdAt": 1727683200000,
+    "labels": ["Frontend", "Backend"],
+    "description": "Map stays blank on load"
+  },
+  {
+    "_id": "abc131",
+    "title": "Cart items duplicated",
+    "severity": 6,
+    "createdAt": 1726646400000,
+    "labels": ["frontend", "cart", "bug"],
+    "description": "Adding items causes duplicates"
+  },
+  {
+    "_id": "abc132",
+    "title": "User cannot reset password",
+    "severity": 9,
+    "createdAt": 1725508800000,
+    "labels": ["backend", "auth", "Critical"],
+    "description": "Password reset link not working"
+  },
+  {
+    "_id": "abc133",
+    "title": "Dashboard loads slowly",
+    "severity": 0,
+    "createdAt": 1724889600000,
+    "labels": ["performance", "frontend"],
+    "description": "Dashboard takes 10+ seconds to load"
+  },
+  {
+    "_id": "abc134",
+    "title": "Mobile menu overlaps content",
+    "severity": 3,
+    "createdAt": 1724270400000,
+    "labels": ["mobile", "CSS", "frontend"],
+    "description": "Menu covers page content on mobile"
+  },
+  {
+    "_id": "abc135",
+    "title": "Database connection timeout",
+    "severity": 8,
+    "createdAt": 1723651200000,
+    "labels": ["database", "backend", "critical"],
+    "description": "DB queries timing out randomly"
+  },
+  {
+    "_id": "abc136",
+    "title": "Form validation bypassed",
+    "severity": 7,
+    "createdAt": 1723032000000,
+    "labels": ["security", "frontend", "validation"],
+    "description": "Required fields can be submitted empty"
+  },
+  {
+    "_id": "abc137",
+    "title": "Images not displaying on Safari",
+    "severity": 5,
+    "createdAt": 1722412800000,
+    "labels": ["safari", "images", "frontend"],
+    "description": "All images show as broken on Safari"
+  },
+  {
+    "_id": "abc138",
+    "title": "API returns 500 on weekend",
+    "severity": 6,
+    "createdAt": 1721793600000,
+    "labels": ["API", "backend", "server"],
+    "description": "Server errors only occur on weekends"
+  },
+  {
+    "_id": "abc139",
+    "title": "Autocomplete suggestions wrong",
+    "severity": 2,
+    "createdAt": 1721174400000,
+    "labels": ["autocomplete", "search", "frontend"],
+    "description": "Search suggestions don't match query"
+  },
+  {
+    "_id": "abc140",
+    "title": "Memory leak in video player",
+    "severity": 7,
+    "createdAt": 1720555200000,
+    "labels": ["memory", "video", "performance"],
+    "description": "Browser crashes after playing videos"
+  },
+  {
+    "_id": "abc141",
+    "title": "Excel export contains broken data",
+    "severity": 5,
+    "createdAt": 1719936000000,
+    "labels": ["export", "excel", "data"],
+    "description": "Exported spreadsheet has corrupted cells"
+  },
+  {
+    "_id": "abc142",
+    "title": "Dark mode switches randomly",
+    "severity": 3,
+    "createdAt": 1719316800000,
+    "labels": ["theme", "UI", "frontend"],
+    "description": "Theme toggles without user action"
+  },
+  {
+    "_id": "abc143",
+    "title": "Chat messages out of order",
+    "severity": 6,
+    "createdAt": 1718697600000,
+    "labels": ["chat", "websocket", "backend"],
+    "description": "Messages appear in wrong chronological order"
+  },
+  {
+    "_id": "abc144",
+    "title": "Calendar events disappear",
+    "severity": 8,
+    "createdAt": 1718078400000,
+    "labels": ["calendar", "data", "critical"],
+    "description": "Scheduled events vanish after page refresh"
+  },
+  {
+    "_id": "abc145",
+    "title": "Footer overlaps on small screens",
+    "severity": 2,
+    "createdAt": 1717459200000,
+    "labels": ["responsive", "CSS", "footer"],
+    "description": "Footer covers content on phones"
+  },
+  {
+    "_id": "abc146",
+    "title": "File upload progress stuck",
+    "severity": 4,
+    "createdAt": 1716840000000,
+    "labels": ["upload", "progress", "frontend"],
+    "description": "Progress bar freezes at 50%"
+  },
+  {
+    "_id": "abc147",
+    "title": "Duplicate user accounts created",
+    "severity": 7,
+    "createdAt": 1716220800000,
+    "labels": ["users", "database", "backend"],
+    "description": "Same email creates multiple accounts"
+  },
+  {
+    "_id": "abc148",
+    "title": "Sorting breaks on page reload",
+    "severity": 3,
+    "createdAt": 1715601600000,
+    "labels": ["sorting", "state", "frontend"],
+    "description": "Table sort order resets unexpectedly"
+  },
+  {
+    "_id": "abc149",
+    "title": "SSL certificate expired",
+    "severity": 9,
+    "createdAt": 1714982400000,
+    "labels": ["security", "SSL", "infrastructure"],
+    "description": "HTTPS connections failing"
+  },
+  {
+    "_id": "abc150",
+    "title": "Tooltip text cut off",
+    "severity": 1,
+    "createdAt": 1714363200000,
+    "labels": ["tooltip", "CSS", "UI"],
+    "description": "Long tooltips get clipped"
+  },
+  {
+    "_id": "abc151",
+    "title": "Background job queue overflow",
+    "severity": 8,
+    "createdAt": 1713744000000,
+    "labels": ["queue", "jobs", "backend"],
+    "description": "Job queue fills up and stops processing"
+  },
+  {
+    "_id": "abc152",
+    "title": "Print layout completely broken",
+    "severity": 4,
+    "createdAt": 1713124800000,
+    "labels": ["print", "CSS", "layout"],
+    "description": "Printed pages have overlapping text"
+  },
+  {
+    "_id": "abc153",
+    "title": "Session expires too quickly",
+    "severity": 5,
+    "createdAt": 1712505600000,
+    "labels": ["session", "auth", "backend"],
+    "description": "Users logged out after 5 minutes"
+  },
+  {
+    "_id": "abc154",
+    "title": "Drag and drop not working",
+    "severity": 6,
+    "createdAt": 1711886400000,
+    "labels": ["drag-drop", "interaction", "frontend"],
+    "description": "Cannot move items between lists"
+  },
+  {
+    "_id": "abc155",
+    "title": "Analytics data incorrect",
+    "severity": 7,
+    "createdAt": 1711267200000,
+    "labels": ["analytics", "data", "tracking"],
+    "description": "User metrics showing wrong numbers"
+  },
+  {
+    "_id": "abc156",
+    "title": "Buttons too small on mobile",
+    "severity": 2,
+    "createdAt": 1710648000000,
+    "labels": ["mobile", "accessibility", "UI"],
+    "description": "Touch targets below recommended size"
+  },
+  {
+    "_id": "abc157",
+    "title": "Cache invalidation failing",
+    "severity": 6,
+    "createdAt": 1710028800000,
+    "labels": ["cache", "backend", "performance"],
+    "description": "Old data persists despite updates"
+  },
+  {
+    "_id": "abc158",
+    "title": "Color contrast too low",
+    "severity": 3,
+    "createdAt": 1709409600000,
+    "labels": ["accessibility", "contrast", "design"],
+    "description": "Text hard to read for visually impaired"
+  },
+  {
+    "_id": "abc159",
+    "title": "Backup system not running",
+    "severity": 9,
+    "createdAt": 1708790400000,
+    "labels": ["backup", "critical", "infrastructure"],
+    "description": "Daily backups haven't run in weeks"
+  },
+  {
+    "_id": "abc160",
+    "title": "Keyboard navigation broken",
+    "severity": 4,
+    "createdAt": 1708171200000,
+    "labels": ["keyboard", "accessibility", "navigation"],
+    "description": "Tab key doesn't focus form elements"
+  },
+  {
+    "_id": "abc161",
+    "title": "Email templates garbled",
+    "severity": 5,
+    "createdAt": 1707552000000,
+    "labels": ["email", "templates", "formatting"],
+    "description": "Automated emails have broken HTML"
+  },
+  {
+    "_id": "abc162",
+    "title": "Widget crashes on resize",
+    "severity": 6,
+    "createdAt": 1706932800000,
+    "labels": ["widget", "resize", "javascript"],
+    "description": "Dashboard widget freezes when window resized"
+  },
+  {
+    "title": "trying",
+    "severity": 3,
+    "createdAt": 1755096157565,
+    "_id": "t4Ntj"
+  },
+  {
+    "title": null,
+    "severity": 0,
+    "createdAt": 1755098401358,
+    "_id": "h2B4s"
+  },
+  {
+    "title": null,
+    "severity": 0,
+    "createdAt": 1755098439047,
+    "_id": "eurQl"
+  }
+]

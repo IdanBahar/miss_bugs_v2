@@ -1,0 +1,82 @@
+[
+  {
+    "_id": "507f1f77bcf86cd799439011",
+    "username": "john_doe",
+    "fullname": "John Doe",
+    "password": "$2b$10$K7L/8Y.6F4G9H2J3K4L5M6N7",
+    "score": 1250,
+    "isAdmin": false
+  },
+  {
+    "_id": "507f1f77bcf86cd799439012",
+    "username": "admin_user",
+    "fullname": "Administrator",
+    "password": "$2b$10$A1B2C3D4E5F6G7H8I9J0K1L2",
+    "score": 0,
+    "isAdmin": true
+  },
+  {
+    "_id": "507f1f77bcf86cd799439013",
+    "username": "sarah_jones",
+    "fullname": "Sarah Jones",
+    "password": "$2b$10$M3N4O5P6Q7R8S9T0U1V2W3X4",
+    "score": 2340,
+    "isAdmin": false
+  },
+  {
+    "_id": "507f1f77bcf86cd799439014",
+    "username": "mike_wilson",
+    "fullname": "Michael Wilson",
+    "password": "$2b$10$Y5Z6A7B8C9D0E1F2G3H4I5J6",
+    "score": 890,
+    "isAdmin": false
+  },
+  {
+    "_id": "507f1f77bcf86cd799439015",
+    "username": "super_admin",
+    "fullname": "Super Admin",
+    "password": "$2b$10$K7L8M9N0O1P2Q3R4S5T6U7V8",
+    "score": 0,
+    "isAdmin": true
+  },
+  {
+    "_id": "507f1f77bcf86cd799439016",
+    "username": "emma_brown",
+    "fullname": "Emma Brown",
+    "password": "$2b$10$W9X0Y1Z2A3B4C5D6E7F8G9H0",
+    "score": 3750,
+    "isAdmin": false
+  },
+  {
+    "_id": "507f1f77bcf86cd799439017",
+    "username": "alex_garcia",
+    "fullname": "Alex Garcia",
+    "password": "$2b$10$I1J2K3L4M5N6O7P8Q9R0S1T2",
+    "score": 1680,
+    "isAdmin": false
+  },
+  {
+    "_id": "507f1f77bcf86cd799439018",
+    "username": "lisa_taylor",
+    "fullname": "Lisa Taylor",
+    "password": "$2b$10$U3V4W5X6Y7Z8A9B0C1D2E3F4",
+    "score": 420,
+    "isAdmin": false
+  },
+  {
+    "_id": "507f1f77bcf86cd799439019",
+    "username": "moderator1",
+    "fullname": "David Kim",
+    "password": "$2b$10$G5H6I7J8K9L0M1N2O3P4Q5R6",
+    "score": 0,
+    "isAdmin": true
+  },
+  {
+    "_id": "507f1f77bcf86cd79943901a",
+    "username": "new_player",
+    "fullname": "Jamie Rodriguez",
+    "password": "$2b$10$S7T8U9V0W1X2Y3Z4A5B6C7D8",
+    "score": 50,
+    "isAdmin": false
+  }
+]
